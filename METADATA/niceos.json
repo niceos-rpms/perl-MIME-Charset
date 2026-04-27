@@ -1,0 +1,116 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-mime-charset:perl-mime-charset:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(Module::Install::Metadata)",
+      "perl(Module::Install::Win32)",
+      "perl(Module::Install::WriteAll)",
+      "perl(Test)",
+      "perl(Test::More)",
+      "perl(Test::Pod) >= 1.00",
+      "perl(inc::Module::Install)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-MIME-Charset@1.013.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "8208ef810f38caea839468453f5c0d301e0002bb93ff38d177a8fdcd3fe31750",
+  "metadata_format": 2,
+  "package_dir": "perl-MIME-Charset",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-MIME-Charset.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "MIME-Charset-1.013.1.tar.gz",
+        "gost12": "55bf356056983f7152b7cd241af3b47403187f63f081c494310c47068c95cd80",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "MIME-Charset-1.013.1.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/MIME-Charset-1.013.1.tar.gz",
+        "sha256": "1bb7a6e0c0d251f23d6e60bf84c9adefc5b74eec58475bfee4d39107e60870f0",
+        "size": 55939,
+        "token": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/MIME-Charset-1.013.1.tar.gz",
+        "wanted": "MIME-Charset-1.013.1.tar.gz"
+      },
+      {
+        "dst_name": "MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+        "gost12": "7a34f9a015144e3f763e8fc953a814eb144375c47fb10dfd5f55b9d80e4262e6",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/perl-MIME-Charset/raw/rawhide/f/MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+        "sha256": "e950f210398c89ff3e9b6619ce2073c963879f408c3b4fada9fa599865cfdadb",
+        "size": 1023,
+        "token": "https://src.fedoraproject.org/rpms/perl-MIME-Charset/raw/rawhide/f/MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+        "wanted": "MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 1,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.013.1-1",
+    "gost12": "f63376441acf096dd467e040cc53a9b01846abf331ed3eb1efb6b384cc87ffe0",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-MIME-Charset",
+    "preprocessed_sha256": "0f05970c145e84723f152df06e4b1eab35c5392ea37d1edf91d208221946382c",
+    "release": "1",
+    "sha256": "b0d46440d92fdd1228feebc3c83005b3e45c129af1cf676d804c265cbec9472e",
+    "summary": "Charset information for MIME",
+    "url": "https://metacpan.org/release/MIME-Charset",
+    "version": "1.013.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org",
+      "src.fedoraproject.org"
+    ]
+  }
+}

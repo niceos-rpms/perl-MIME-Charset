@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/MIME-Charset"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-MIME-Charset",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-MIME-Charset"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.013.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b0d46440d92fdd1228feebc3c83005b3e45c129af1cf676d804c265cbec9472e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8208ef810f38caea839468453f5c0d301e0002bb93ff38d177a8fdcd3fe31750"
+        }
+      ],
+      "purl": "pkg:rpm/perl-MIME-Charset@1.013.1-1",
+      "type": "library",
+      "version": "1.013.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1bb7a6e0c0d251f23d6e60bf84c9adefc5b74eec58475bfee4d39107e60870f0"
+        }
+      ],
+      "name": "MIME-Charset-1.013.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/MIME-Charset-1.013.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "MIME-Charset-1.013.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e950f210398c89ff3e9b6619ce2073c963879f408c3b4fada9fa599865cfdadb"
+        }
+      ],
+      "name": "MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/perl-MIME-Charset/raw/rawhide/f/MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/MIME-Charset"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-MIME-Charset",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-MIME-Charset"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.013.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "b0d46440d92fdd1228feebc3c83005b3e45c129af1cf676d804c265cbec9472e"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "8208ef810f38caea839468453f5c0d301e0002bb93ff38d177a8fdcd3fe31750"
+        }
+      ],
+      "purl": "pkg:rpm/perl-MIME-Charset@1.013.1-1",
+      "type": "library",
+      "version": "1.013.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

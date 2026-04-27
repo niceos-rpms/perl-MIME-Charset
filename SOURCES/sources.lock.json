@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "MIME-Charset-1.013.1.tar.gz",
+      "gost12": "55bf356056983f7152b7cd241af3b47403187f63f081c494310c47068c95cd80",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "MIME-Charset-1.013.1.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/MIME-Charset-1.013.1.tar.gz",
+      "sha256": "1bb7a6e0c0d251f23d6e60bf84c9adefc5b74eec58475bfee4d39107e60870f0",
+      "size": 55939,
+      "token": "https://cpan.metacpan.org/authors/id/N/NE/NEZUMI/MIME-Charset-1.013.1.tar.gz",
+      "wanted": "MIME-Charset-1.013.1.tar.gz"
+    },
+    {
+      "dst_name": "MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+      "gost12": "7a34f9a015144e3f763e8fc953a814eb144375c47fb10dfd5f55b9d80e4262e6",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/perl-MIME-Charset/raw/rawhide/f/MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+      "sha256": "e950f210398c89ff3e9b6619ce2073c963879f408c3b4fada9fa599865cfdadb",
+      "size": 1023,
+      "token": "https://src.fedoraproject.org/rpms/perl-MIME-Charset/raw/rawhide/f/MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch",
+      "wanted": "MIME-Charset-1.012-Do-not-install-modules-from-the-Internet.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-MIME-Charset",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.013.1-1",
+    "name": "perl-MIME-Charset",
+    "release": "1",
+    "version": "1.013.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-MIME-Charset.spec",
+    "gost12": "f63376441acf096dd467e040cc53a9b01846abf331ed3eb1efb6b384cc87ffe0",
+    "preprocessed_sha256": "0f05970c145e84723f152df06e4b1eab35c5392ea37d1edf91d208221946382c",
+    "sha256": "b0d46440d92fdd1228feebc3c83005b3e45c129af1cf676d804c265cbec9472e"
+  }
+}
